@@ -1,0 +1,154 @@
+:root {
+  --bg: #090914;
+  --surface: rgba(255,255,255,0.05);
+  --text: #eef2ff;
+  --muted: #9aa4c0;
+  --accent: #d4f0ff;
+  --accent-strong: #a65cff;
+  --button: linear-gradient(135deg, #6b9dff, #d365ff);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at 20% 20%, rgba(166,92,255,0.16), transparent 24%), radial-gradient(circle at 80% 10%, rgba(100,215,255,0.12), transparent 22%), var(--bg);
+  color: var(--text);
+}
+
+.wrapper {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+  display: grid;
+  gap: 2rem;
+}
+
+.header-section {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.tagline {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  margin: 0;
+}
+
+.subtitle {
+  max-width: 42rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.cards-row {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.service-card {
+  padding: 1.6rem;
+  border-radius: 24px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  display: grid;
+  gap: 1rem;
+}
+
+.service-card.primary {
+  border-color: rgba(166,92,255,0.35);
+  background: rgba(166,92,255,0.12);
+}
+
+.top-badge {
+  align-self: start;
+  display: inline-flex;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.12);
+  color: var(--accent-strong);
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.duration {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.booking-section {
+  padding: 1.75rem;
+  border-radius: 28px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.booking-section h2 {
+  margin-top: 0;
+}
+
+label {
+  display: grid;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.06);
+  color: var(--text);
+  font: inherit;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: rgba(166,92,255,0.8);
+  box-shadow: 0 0 0 4px rgba(166,92,255,0.12);
+}
+
+.message {
+  min-height: 1.25rem;
+  margin-bottom: 1rem;
+  color: #94d7ff;
+}
+
+.action-btn {
+  width: 100%;
+  border: none;
+  border-radius: 18px;
+  padding: 1rem 1.2rem;
+  font-weight: 700;
+  font-size: 1rem;
+  background: var(--button);
+  color: #070814;
+  cursor: pointer;
+  animation: pulse 2.7s ease-in-out infinite;
+  transition: transform 0.24s ease;
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255,255,255,0); }
+  50% { box-shadow: 0 0 0 18px rgba(166,92,255,0.08); }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agendamento Pet - IA B</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <header class="header-section">
+      <p class="tagline">Experiência do usuário em primeiro lugar</p>
+      <h1>Seu pet merece o agendamento mais fácil e seguro</h1>
+      <p class="subtitle">Serviços claros, tempos visíveis e um destaque inteligente para ajudar na decisão.</p>
+    </header>
+
+    <section class="cards-row">
+      <article class="service-card primary">
+        <span class="top-badge">Mais Vendido</span>
+        <h2>Banho e Tosa Higiênica</h2>
+        <p class="duration">1h30</p>
+        <p>Procedimento ideal para pelagem saudável e higiene completa.</p>
+      </article>
+      <article class="service-card">
+        <h3>Banho Express</h3>
+        <p class="duration">30 min</p>
+        <p>Perfeito para uma limpeza rápida entre visitas.</p>
+      </article>
+      <article class="service-card">
+        <h3>Hidratação Premium</h3>
+        <p class="duration">1h00</p>
+        <p>Tratamento suave para pelagem brilhante e confortável.</p>
+      </article>
+    </section>
+
+    <section class="booking-section">
+      <h2>Agende seu horário</h2>
+      <form id="bookingFormB">
+        <label>
+          Nome
+          <input type="text" name="name" required placeholder="Nome completo" />
+        </label>
+        <label>
+          Telefone
+          <input type="tel" id="phoneB" name="phone" required placeholder="(00) 00000-0000" maxlength="15" />
+        </label>
+        <label>
+          Data
+          <input type="date" id="dateB" name="date" required />
+        </label>
+        <label>
+          Serviço
+          <select name="service" required>
+            <option value="">Escolha um serviço</option>
+            <option value="banho-tosa">Banho e Tosa Higiênica</option>
+            <option value="banho-express">Banho Express</option>
+            <option value="hidratacao">Hidratação Premium</option>
+          </select>
+        </label>
+        <p id="messageB" class="message"></p>
+        <button type="submit" class="action-btn">Reservar agora</button>
+      </form>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
